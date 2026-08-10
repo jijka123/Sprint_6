@@ -1,12 +1,14 @@
-public class TrainingSession {
+package timetable;
 
-    //группа
+import coach.Coach;
+import group.Group;
+import time.DayOfWeek;
+import time.TimeOfDay;
+
+public class TrainingSession {
     private Group group;
-    //тренер
     private Coach coach;
-    //день недели
     private DayOfWeek dayOfWeek;
-    //время начала занятия
     private TimeOfDay timeOfDay;
 
     public TrainingSession(Group group, Coach coach, DayOfWeek dayOfWeek, TimeOfDay timeOfDay) {

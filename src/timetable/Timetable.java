@@ -1,7 +1,13 @@
+package timetable;
+
+import coach.Coach;
+import coach.CounterOfTrainings;
+import time.DayOfWeek;
+import time.TimeOfDay;
+
 import java.util.*;
 
 public class Timetable {
-
     private Map<DayOfWeek, TreeMap<TimeOfDay, List<TrainingSession>>> timetable = new HashMap<>();
 
     public void addNewTrainingSession(TrainingSession trainingSession) {
@@ -36,6 +42,7 @@ public class Timetable {
         }
         return new ArrayList<>(sessions);
     }
+
     public List<CounterOfTrainings> getCountByCoaches() {
         HashMap<Coach, Integer> top = new HashMap<>();
         for (TreeMap<TimeOfDay, List<TrainingSession>> treeMap: timetable.values()) {
@@ -53,6 +60,7 @@ public class Timetable {
         counterOfTrainings.sort(comparator);
         return counterOfTrainings;
     }
+
     Comparator<CounterOfTrainings> comparator = new Comparator<>() {
         @Override
         public int compare(CounterOfTrainings o1, CounterOfTrainings o2) {

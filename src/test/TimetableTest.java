@@ -1,9 +1,13 @@
+package test;
+
+import coach.*;
+import timetable.*;
+import group.*;
+import time.*;
+
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
-
-import java.util.Collections;
 import java.util.List;
-import java.util.Objects;
 
 public class TimetableTest {
 
@@ -126,7 +130,7 @@ public class TimetableTest {
 
     //тесты для тренеров
 
-    // тест сортировки тренеров 1
+    // тест сортировки тренеров
     @Test
     void testCoachSort() {
         Timetable timetable = new Timetable();
@@ -180,6 +184,7 @@ public class TimetableTest {
     }
 
     // Тест пустого расписания
+
     @Test
     void testCoachListInEmptyTimetable() {
         Timetable timetable = new Timetable();
